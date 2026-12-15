@@ -8,7 +8,8 @@ PL 정적 요소(Static Logic)에 배치되는 장면 조도 판정기(`checker_
 ```text
 JNU_DFXISP_DFX/
 ├── docs/
-│   └── ch2_dfx.pdf                   # 2장 튜토리얼 문서 (Scene Checker IP 설계 및 DFX 통합·구현·검증)
+│   ├── ch2_dfx.pdf                   # 2장 튜토리얼 문서 (문서형 PDF)
+│   └── ch2_dfx_slides.pdf            # 2장 튜토리얼 슬라이드 (슬라이드형 PDF)
 ├── checker/
 │   ├── checker.hpp, checker.cpp      # Scene Checker HLS C++ 소스 (checker_scan)
 │   ├── checker_tutorial_tb.cpp       # HLS C-Simulation 튜토리얼 테스트벤치
@@ -37,7 +38,9 @@ JNU_DFXISP_DFX/
 
 ## 시작하기
 
-1. [docs/ch2_dfx.pdf](docs/ch2_dfx.pdf)를 열고 절차를 따라 진행합니다.
+1. 아래 두 가지 형식 중 편한 문서를 선택해 절차를 따라 진행합니다.
+   - **문서형(Word 기반) PDF:** [docs/ch2_dfx.pdf](docs/ch2_dfx.pdf)
+   - **슬라이드형(PPTX 기반) PDF:** [docs/ch2_dfx_slides.pdf](docs/ch2_dfx_slides.pdf)
 2. Vitis Unified IDE (HLS 컴포넌트 작업):
 
 ```bash

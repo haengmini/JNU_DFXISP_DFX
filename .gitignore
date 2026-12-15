@@ -6,3 +6,5 @@ __pycache__/
 
 # RM 래퍼 시뮬레이션 기본 출력
 rm_wrapper/sim_results/
+
+*.pptx
