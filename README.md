@@ -1,15 +1,14 @@
 # JNU_DFXISP_DFX — 2장. Scene Checker IP 설계 및 DFX 전환 구성
 
 AMD ZCU104(`xczu7ev-ffvc1156-2-e`) 기반 **DFXISP** 튜토리얼의 2장 저장소입니다.  
-2장 A에서는 PL 정적 요소(Static Logic)에 배치되는 장면 조도 판정기(`checker_scan` HLS + 히스테리시스·DFX 트리거 RTL)를 Vitis Unified IDE 2024.1과 Vivado 2024.1에서 검증하고 사용자 IP(`checker_ip`)로 패키징합니다.
+PL 정적 요소(Static Logic)에 배치되는 장면 조도 판정기(`checker_scan` HLS + 히스테리시스·DFX 트리거 RTL)를 Vitis Unified IDE 2024.1과 Vivado 2024.1에서 검증·패키징(`checker_ip`)하고, Normal/Lowlight ISP 재구성 모듈(RM)과 DFX 부분 재구성(Dynamic Function eXchange) 회로를 통합·구현·검증합니다.
 
 ## 구성
 
 ```text
 JNU_DFXISP_DFX/
 ├── docs/
-│   ├── ch2A_checker_design.pdf       # 2장 A 튜토리얼 문서 (Scene Checker IP)
-│   └── ch2B_dfx_integration.pdf      # 2장 B 튜토리얼 문서 (DFX 통합·구현·검증)
+│   └── ch2_dfx.pdf                   # 2장 튜토리얼 문서 (Scene Checker IP 설계 및 DFX 통합·구현·검증)
 ├── checker/
 │   ├── checker.hpp, checker.cpp      # Scene Checker HLS C++ 소스 (checker_scan)
 │   ├── checker_tutorial_tb.cpp       # HLS C-Simulation 튜토리얼 테스트벤치
@@ -38,7 +37,7 @@ JNU_DFXISP_DFX/
 
 ## 시작하기
 
-1. 2장 A: [docs/ch2A_checker_design.pdf](docs/ch2A_checker_design.pdf), 2장 B: [docs/ch2B_dfx_integration.pdf](docs/ch2B_dfx_integration.pdf)를 열고 절차를 따라 진행합니다.
+1. [docs/ch2_dfx.pdf](docs/ch2_dfx.pdf)를 열고 절차를 따라 진행합니다.
 2. Vitis Unified IDE (HLS 컴포넌트 작업):
 
 ```bash
@@ -53,4 +52,4 @@ source /tools/Xilinx/Vivado/2024.1/settings64.sh && vivado
 
 - **대상 파트:** `xczu7ev-ffvc1156-2-e` (ZCU104)
 - **목표 클럭:** `4ns` (250 MHz, HLS)
-- **보드 필요 여부:** 2장 A는 불필요 (Ubuntu PC + Vitis/Vivado 2024.1로 완료)
+- **보드 필요 여부:** 불필요 (Ubuntu PC + Vitis/Vivado 2024.1로 완료)
